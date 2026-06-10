@@ -16,7 +16,7 @@ values
 -- -- -- Sample Data for students Table
 INSERT INTO students(student_name,department,join_date)
 VALUES
-('Saloni Tripti', 'CSE', '2025-06-15'),
+('Saloni Goel', 'CSE', '2025-06-15'),
 ('Rahul Sharma', 'IT', '2025-07-10'),
 ('Priya Singh', 'ECE', '2025-08-05'),
 ('Sneha Patil', 'CSE', '2025-08-20'),
